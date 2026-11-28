@@ -52,7 +52,7 @@ A desktop application for solving numerical analysis problems using different nu
 
 ## Author
 
-Youssef Talaat
+Youssef Mohamed
 
 GitHub: https://github.com/YOUSSEF01234587
 
