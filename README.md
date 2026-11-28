@@ -55,6 +55,8 @@ A desktop application for solving numerical analysis problems using different nu
 Youssef Mohamed
 
 LinkedIn: https://www.linkedin.com/in/youssef-mohamed-278ba5230/
+
 GitHub: https://github.com/YOUSSEF01234587
+
 ---
 Developed as an academic Numerical Methods project.
