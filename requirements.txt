@@ -1,0 +1,6 @@
+
+PySide6>=6.8
+numpy>=2.0
+matplotlib>=3.9
+reportlab>=4.2
+sympy>=1.13

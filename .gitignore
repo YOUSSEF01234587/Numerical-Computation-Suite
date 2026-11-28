@@ -1,0 +1,13 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.log
+*.tmp
+$backup/
+backup_before_ui_*/
+pre_build_backup_*/
+Project_Backup_*/
+Project_Final_Backup_*/
